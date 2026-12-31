@@ -2,6 +2,13 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=2600&pause=900&color=39D353&center=true&vCenter=true&width=700&lines=%24+whoami;sagnikmukherjeecode;CS+Student+%7C+Builder+%7C+Problem+Solver" alt="terminal typing" />
 </div>
 
+<div align="center">
+
+# Sagnik Mukherjee
+**CS Student · Problem Solver · Builder**
+
+</div>
+
 ```console
 sagnik@linux:~$ ./init_profile.sh
 [OK] user      : Sagnik Mukherjee (@sagnikmukherjeecode)
