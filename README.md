@@ -1,167 +1,151 @@
 <div align="center">
-  <img src="./assets/header.svg" width="760" alt="Sagnik Mukherjee — CS Student, Builder, Problem Solver" />
+
+  <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0d1117,50:1f6feb,100:0d1117&amp;height=170&amp;section=header&amp;text=Sagnik%20Mukherjee&amp;fontSize=44&amp;fontColor=f0f6fc&amp;animation=twinkling&amp;fontAlignY=38" alt="Sagnik Mukherjee" />
+
+  <br/>
+
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=19&amp;duration=2400&amp;pause=900&amp;color=58A6FF&amp;center=true&amp;vCenter=true&amp;width=760&amp;height=40&amp;lines=Hi%2C+I%27m+Sagnik+Mukherjee+%F0%9F%91%8B;CS+Student+%C2%B7+Problem+Solver+%C2%B7+Builder;Learning+in+public+%C2%B7+Open+to+opportunities" alt="Typing intro" />
+
+  <br/>
+
+  <a href="mailto:sagniksomu2004@gmail.com">
+    <img src="https://img.shields.io/badge/Email-sagniksomu2004%40gmail.com-EA4335?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email" />
+  </a>
+  <a href="https://github.com/sagnikmukherjeecode">
+    <img src="https://img.shields.io/badge/GitHub-sagnikmukherjeecode-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub" />
+  </a>
+  <a href="https://codeforces.com/profile/dumbledore7007">
+    <img src="https://img.shields.io/badge/Codeforces-dumbledore7007-1F8ACB?style=for-the-badge&amp;logo=codeforces&amp;logoColor=white" alt="Codeforces" />
+  </a>
+
 </div>
 
-```console
-┌──────────────────────────────────────────────────────────────┐
-│ sagnik@linux:~$ neofetch --profile sagnikmukherjeecode       │
-├──────────────────────────────────────────────────────────────┤
-│ user        Sagnik Mukherjee                                 │
-│ handle      @sagnikmukherjeecode                             │
-│ role        CS Student / Aspiring Software Engineer          │
-│ focus       DSA · OOP · memory · systems · problem solving   │
-│ languages   Java · Python · C++ · C                          │
-│ tools       Linux · Bash · Git · GitHub · VS Code            │
-│ interests   math · low-level · quantum computing basics      │
-│ motto       "Entropy always increases."                      │
-│ status      learning in public · open to opportunities       │
-└──────────────────────────────────────────────────────────────┘
-```
+---
+
+## 👋 About Me
+
+I'm **Sagnik Mukherjee**, a Computer Science student who enjoys understanding systems from first principles — how data is represented, how algorithms scale, how memory behaves, and how clean logic turns into reliable software.
+
+I care about **clarity, correctness, and consistency**. I learn in public, build steadily, and focus on fundamentals that compound over time.
+
+> "Entropy always increases."
+
+---
+
+## 🚀 Currently
+
+- 📚 Strengthening core fundamentals: **data structures, algorithms, complexity, OOP, and memory models**
+- 💻 Writing code in **Java, Python, C++, and C**
+- 🧠 Exploring **discrete math, low-level computing, and quantum computing basics**
+- ⚔️ Practicing problem solving on Codeforces as [`dumbledore7007`](https://codeforces.com/profile/dumbledore7007)
+- 🌱 Open to learning, collaborating, and meaningful opportunities
+
+---
+
+## 🛠️ Tech Stack
 
 <div align="center">
-  <img src="./assets/donut.svg" width="680" alt="Animated ASCII spinning donut (slow)" />
+
+  <img src="https://skillicons.dev/icons?i=java,python,cpp,c,linux,bash,git,github,vscode&amp;theme=dark" alt="Languages and tools" />
+
+  <br/><br/>
+
+  <a href="https://www.oracle.com/java/"><img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&amp;logo=openjdk&amp;logoColor=white" alt="Java" /></a>
+  <a href="https://www.python.org/"><img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&amp;logo=python&amp;logoColor=white" alt="Python" /></a>
+  <a href="https://isocpp.org/"><img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&amp;logo=cplusplus&amp;logoColor=white" alt="C++" /></a>
+  <a href="https://www.iso.org/standard/74528.html"><img src="https://img.shields.io/badge/C-555555?style=for-the-badge&amp;logo=c&amp;logoColor=white" alt="C" /></a>
+  <a href="https://www.linux.org/"><img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&amp;logo=linux&amp;logoColor=black" alt="Linux" /></a>
+  <a href="https://www.gnu.org/software/bash/"><img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&amp;logo=gnu-bash&amp;logoColor=white" alt="Bash" /></a>
+  <a href="https://git-scm.com/"><img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="Git" /></a>
+  <a href="https://github.com/"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub" /></a>
+  <a href="https://code.visualstudio.com/"><img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&amp;logo=visualstudiocode&amp;logoColor=white" alt="VS Code" /></a>
+
 </div>
 
-<table><tr><td align="center" valign="top" width="250"><img src="./assets/wizard_ascii.svg" width="240" alt="Animated HD ASCII mystic wizard" /></td><td align="left" valign="top">```console
-┌──────────────────────────────────────────────────────────────┐
-│ sagnik@linux:~$ cat manifesto.txt                            │
-├──────────────────────────────────────────────────────────────┤
-│                                                              │
-│ [01] correctness > cleverness                                │
-│ [02] understand the why, not just how                        │
-│ [03] measure complexity, then optimize                       │
-│ [04] fundamentals compound over time                         │
-│                                                              │
-│ alias  : Dumbledore (in debug logs)                          │
-│ motto  : "Entropy always increases."                         │
-│                                                              │
-└──────────────────────────────────────────────────────────────┘
-```</td></tr></table>
+---
 
-```console
-┌──────────────────────────────────────────────────────────────┐
-│ sagnik@linux:~$ cat about.txt                                │
-├──────────────────────────────────────────────────────────────┤
-│                                                              │
-│   CS student who likes understanding systems from first      │
-│   principles — how data is represented, how algorithms       │
-│   scale, how memory behaves, and how clean logic becomes     │
-│   reliable software.                                         │
-│                                                              │
-│   I value clarity, correctness, and consistency.             │
-│   This GitHub is my public workspace: learn in the open,     │
-│   build steadily, and sharpen the fundamentals that matter.  │
-│                                                              │
-└──────────────────────────────────────────────────────────────┘
-```
+## 📚 Fundamentals
 
-```console
-┌──────────────────────────────────────────────────────────────┐
-│ sagnik@linux:~$ cat profile.json                             │
-├──────────────────────────────────────────────────────────────┤
-│ {                                                            │
-│   "name"      : "Sagnik Mukherjee",                          │
-│   "alias"     : "Dumbledore (in debug logs)",                │
-│   "email"     : "sagniksomu2004@gmail.com",                  │
-│   "languages" : ["Java", "Python", "C++", "C"],              │
-│   "interests" : ["algorithms", "systems", "math",            │
-│                  "quantum basics"],                          │
-│   "values"    : ["clarity", "correctness", "consistency"]    │
-│ }                                                            │
-└──────────────────────────────────────────────────────────────┘
-```
-
-```console
-┌──────────────────────────────────────────────────────────────┐
-│ sagnik@linux:~$ cat fundamentals/dsa.log                     │
-├──────────────────────────────────────────────────────────────┤
-│ structures   arrays · strings · linked lists · stacks        │
-│              queues · trees · graphs · hash maps             │
-│ algorithms   sorting · searching · recursion · greedy        │
-│              BFS / DFS basics                                │
-│ techniques   two pointers · sliding window · hashing         │
-│              bit manipulation (basics)                       │
-│ complexity   Big-O time & space · trade-offs · edge cases    │
-└──────────────────────────────────────────────────────────────┘
-```
-
-```console
-┌──────────────────────────────────────────────────────────────┐
-│ sagnik@linux:~$ cat fundamentals/systems.log                 │
-├──────────────────────────────────────────────────────────────┤
-│ oop          classes · abstraction · encapsulation           │
-│              inheritance · polymorphism                      │
-│ memory       pointers & references · stack vs heap           │
-│              data layout · basic memory management           │
-│ low_level    bits & bytes · compilation flow                 │
-│              execution mental model                          │
-│ debugging    reproduce · isolate · trace · fix · verify      │
-│ workflow     Linux / CLI · Git & GitHub · clean commits      │
-└──────────────────────────────────────────────────────────────┘
-```
-
-```console
-┌──────────────────────────────────────────────────────────────┐
-│ sagnik@linux:~$ cat fundamentals/math.log                    │
-├──────────────────────────────────────────────────────────────┤
-│ discrete     logic · sets · combinatorics intuition          │
-│ quantum      qubits · superposition · measurement            │
-│              basic gates · linear-algebra intuition          │
-│              (basics / self-study)                           │
-│ principle    fundamentals first, depth over buzzwords        │
-└──────────────────────────────────────────────────────────────┘
-```
+| Area | Topics |
+| :--- | :--- |
+| **Data Structures** | Arrays, strings, linked lists, stacks, queues, trees, graphs, hash maps |
+| **Algorithms** | Sorting, searching, recursion, greedy, BFS/DFS, two pointers, sliding window, hashing |
+| **Complexity** | Big-O time & space, trade-offs, edge cases |
+| **Programming** | OOP (abstraction, encapsulation, inheritance, polymorphism), modular & readable code |
+| **Systems** | Pointers & references, stack vs heap, bits & bytes, compilation flow |
+| **Practice** | Debugging (reproduce → isolate → trace → fix → verify), clean Git workflow |
+| **Math** | Discrete logic, sets, combinatorics intuition, quantum basics (qubits, superposition, gates) |
 
 <div align="center">
-  <img src="./assets/stack.svg" width="740" alt="Languages, tools and fundamentals" />
+
+  ![Data Structures](https://img.shields.io/badge/Data%20Structures-2EA043?style=flat-square&logo=github&logoColor=white)
+  ![Algorithms](https://img.shields.io/badge/Algorithms-2EA043?style=flat-square&logo=github&logoColor=white)
+  ![OOP](https://img.shields.io/badge/OOP-388BFD?style=flat-square&logo=github&logoColor=white)
+  ![Big--O](https://img.shields.io/badge/Big--O-388BFD?style=flat-square&logo=github&logoColor=white)
+  ![Problem Solving](https://img.shields.io/badge/Problem%20Solving-D29922?style=flat-square&logo=github&logoColor=white)
+  ![Debugging](https://img.shields.io/badge/Debugging-8B949E?style=flat-square&logo=github&logoColor=white)
+  ![Discrete Math](https://img.shields.io/badge/Discrete%20Math-BC8CFF?style=flat-square&logo=github&logoColor=white)
+  ![Quantum Basics](https://img.shields.io/badge/Quantum%20Basics-BC8CFF?style=flat-square&logo=github&logoColor=white)
+
 </div>
 
-<table>
-<tr><td><code>┌──────────────────────────────────────────────────────────────┐</code></td></tr>
-<tr><td><code>│ sagnik@linux:~$ codeforces --handle dumbledore7007 --live    │</code></td></tr>
-<tr><td><code>├──────────────────────────────────────────────────────────────┤</code></td></tr>
-<tr><td align="center"><a href="https://codeforces.com/profile/dumbledore7007"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fcodeforces.com%2Fapi%2Fuser.info%3Fhandles%3Ddumbledore7007&query=%24.result%5B0%5D.rating&label=rating&suffix=%20(newbie)&style=flat-square&labelColor=0d1117&color=238636&cacheSeconds=3600" alt="Codeforces rating (live)" /></a>
-<a href="https://codeforces.com/profile/dumbledore7007"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fcodeforces.com%2Fapi%2Fuser.info%3Fhandles%3Ddumbledore7007&query=%24.result%5B0%5D.maxRating&label=max%20rating&style=flat-square&labelColor=0d1117&color=238636&cacheSeconds=3600" alt="Codeforces max rating (live)" /></a>
-<a href="https://codeforces.com/profile/dumbledore7007"><img src="https://img.shields.io/badge/handle-dumbledore7007-161b22?style=flat-square&labelColor=0d1117&color=39d353" alt="Codeforces handle" /></a>
-<br/><br/>
-<a href="https://codeforces.com/profile/dumbledore7007"><img src="https://codeforces-readme-stats.vercel.app/api/card?username=dumbledore7007&theme=github_dark&force_username=true&border_color=30363d&title_color=39d353&icon_color=58a6ff&bg_color=0d1117&font_family=Fira%20Code" alt="Codeforces stats card" /></a></td></tr>
-<tr><td><code>└──────────────────────────────────────────────────────────────┘</code></td></tr>
-</table>
+---
 
-```console
-┌──────────────────────────────────────────────────────────────┐
-│ sagnik@linux:~$                                              │
-├──────────────────────────────────────────────────────────────┤
-│   GET codeforces.com/api/user.info?handles=dumbledore7007    │
-│   status: 200 ok · live rating · consistent practice         │
-└──────────────────────────────────────────────────────────────┘
-```
+## ⚔️ Codeforces
 
-<table>
-<tr><td><code>┌──────────────────────────────────────────────────────────────┐</code></td></tr>
-<tr><td><code>│ sagnik@linux:~$ git stats --user sagnikmukherjeecode         │</code></td></tr>
-<tr><td><code>├──────────────────────────────────────────────────────────────┤</code></td></tr>
-<tr><td align="center"><img src="https://github-readme-stats.vercel.app/api?username=sagnikmukherjeecode&show_icons=true&hide_border=true&bg_color=0d1117&title_color=39d353&icon_color=58a6ff&text_color=c9d1d9&ring_color=238636&rank_icon=github" height="160" alt="GitHub stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sagnikmukherjeecode&layout=compact&hide_border=true&bg_color=0d1117&title_color=39d353&text_color=c9d1d9&langs_count=6" height="160" alt="Top languages" />
-<br/>
-<img src="https://streak-stats.demolab.com?user=sagnikmukherjeecode&hide_border=true&background=0D1117&ring=39D353&fire=58A6FF&currStreakLabel=39D353&sideLabels=C9D1D9&dates=8B949E&currStreakNum=C9D1D9&sideNums=C9D1D9" alt="GitHub streak" /></td></tr>
-<tr><td><code>└──────────────────────────────────────────────────────────────┘</code></td></tr>
-</table>
+<div align="center">
 
-```console
-┌──────────────────────────────────────────────────────────────┐
-│ sagnik@linux:~$ cat contact.txt                              │
-├──────────────────────────────────────────────────────────────┤
-│ email      : sagniksomu2004@gmail.com                        │
-│ github     : github.com/sagnikmukherjeecode                  │
-│ codeforces : codeforces.com/profile/dumbledore7007           │
-│                                                              │
-│ ❯ fortune --dumbledore                                       │
-│   "It is our choices that show what we truly are,            │
-│    far more than our abilities."                             │
-│                                   — Albus Dumbledore         │
-│                                                              │
-│ ❯ exit 0                                                     │
-│   open to learning, building, and meaningful opportunities.  │
-└──────────────────────────────────────────────────────────────┘
-```
+  <a href="https://codeforces.com/profile/dumbledore7007">
+    <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fcodeforces.com%2Fapi%2Fuser.info%3Fhandles%3Ddumbledore7007&amp;query=%24.result%5B0%5D.rating&amp;label=Rating&amp;style=for-the-badge&amp;logo=codeforces&amp;logoColor=white&amp;color=1F8ACB&amp;cacheSeconds=3600" alt="Live Codeforces rating" />
+  </a>
+  <a href="https://codeforces.com/profile/dumbledore7007">
+    <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fcodeforces.com%2Fapi%2Fuser.info%3Fhandles%3Ddumbledore7007&amp;query=%24.result%5B0%5D.maxRating&amp;label=Max%20Rating&amp;style=for-the-badge&amp;logo=codeforces&amp;logoColor=white&amp;color=1F8ACB&amp;cacheSeconds=3600" alt="Live Codeforces max rating" />
+  </a>
+  <a href="https://codeforces.com/profile/dumbledore7007">
+    <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fcodeforces.com%2Fapi%2Fuser.info%3Fhandles%3Ddumbledore7007&amp;query=%24.result%5B0%5D.rank&amp;label=Rank&amp;style=for-the-badge&amp;logo=codeforces&amp;logoColor=white&amp;color=1F8ACB&amp;cacheSeconds=3600" alt="Live Codeforces rank" />
+  </a>
+
+  <br/><br/>
+
+  <a href="https://codeforces.com/profile/dumbledore7007">
+    <img src="https://codeforces-readme-stats.vercel.app/api/card?username=dumbledore7007&amp;theme=github_dark&amp;force_username=true&amp;border_color=30363d&amp;title_color=58a6ff&amp;icon_color=3fb950&amp;bg_color=0d1117" alt="Codeforces statistics" />
+  </a>
+
+</div>
+
+---
+
+## 📊 GitHub Stats
+
+<div align="center">
+
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=sagnikmukherjeecode&amp;theme=tokyoNight" alt="GitHub profile details" />
+  <img src="https://streak-stats.demolab.com?user=sagnikmukherjeecode&amp;theme=tokyoNight&amp;hide_border=true" alt="GitHub contribution streak" />
+
+  <br/><br/>
+
+  <img width="800" src="https://github-readme-activity-graph.vercel.app/graph?username=sagnikmukherjeecode&amp;theme=github-compact&amp;hide_border=true&amp;area=true" alt="GitHub activity graph" />
+
+</div>
+
+---
+
+## 📫 Get in Touch
+
+| | |
+| :--- | :--- |
+| 📧 **Email** | [sagniksomu2004@gmail.com](mailto:sagniksomu2004@gmail.com) |
+| 🐙 **GitHub** | [@sagnikmukherjeecode](https://github.com/sagnikmukherjeecode) |
+| ⚔️ **Codeforces** | [dumbledore7007](https://codeforces.com/profile/dumbledore7007) |
+
+---
+
+<div align="center">
+
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=400&amp;size=13&amp;duration=3000&amp;pause=1200&amp;color=8B949E&amp;center=true&amp;vCenter=true&amp;width=760&amp;height=30&amp;lines=%22It+is+our+choices%2C+that+show+what+we+truly+are%2C+far+more+than+our+abilities.%22" alt="Quote" />
+
+  <br/>
+
+  <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0d1117,50:1f6feb,100:0d1117&amp;height=100&amp;section=footer" alt="" />
+
+</div>
