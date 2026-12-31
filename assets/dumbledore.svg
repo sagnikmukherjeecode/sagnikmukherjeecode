@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="520" viewBox="0 0 860 520" role="img" aria-label="Animated ASCII portrait of Albus Dumbledore">
+  <defs>
+    <style>
+      .bg { fill: #0d1117; }
+      .frame { fill: none; stroke: #238636; stroke-width: 1.5; }
+      .title { font: 14px 'Fira Code', 'DejaVu Sans Mono', Consolas, monospace; fill: #39d353; }
+      .dim { font: 13px 'Fira Code', 'DejaVu Sans Mono', Consolas, monospace; fill: #6e7681; }
+      .ascii { font: 14px 'Fira Code', 'DejaVu Sans Mono', Consolas, monospace; white-space: pre; }
+      .hat { fill: #9d7cff; }
+      .hat2 { fill: #c4b5fd; }
+      .skin { fill: #d2b48c; }
+      .hair { fill: #d7dce2; }
+      .beard { fill: #e6edf3; }
+      .eye { fill: #7ee787; }
+      .robe { fill: #58a6ff; }
+      .robe2 { fill: #39d353; }
+      .gold { fill: #d4a72c; }
+      .star { fill: #39d353; }
+      .quote { font: italic 14px 'Fira Code', 'DejaVu Sans Mono', Consolas, monospace; fill: #8b949e; }
+      .sig { font: 13px 'Fira Code', 'DejaVu Sans Mono', Consolas, monospace; fill: #39d353; }
+    </style>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="1.5" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <linearGradient id="scan" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0%" stop-color="#39d353" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#39d353" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#39d353" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect class="bg" x="0" y="0" width="860" height="520" rx="10"/>
+  <rect class="frame" x="8" y="8" width="844" height="504" rx="8"/>
+
+  <!-- terminal title bar -->
+  <text class="title" x="28" y="36">sagnik@linux:~$ cat ./albus_dumbledore.asc</text>
+  <circle cx="800" cy="30" r="5" fill="#f85149" opacity="0.8"/>
+  <circle cx="818" cy="30" r="5" fill="#d29922" opacity="0.8"/>
+  <circle cx="836" cy="30" r="5" fill="#3fb950" opacity="0.8"/>
+  <line x1="20" y1="50" x2="840" y2="50" stroke="#21262d" stroke-width="1"/>
+
+  <!-- twinkling stars -->
+  <g class="star" filter="url(#glow)">
+    <text x="60" y="90" font-size="16" fill="#39d353">* <animate attribute-name="opacity" values="0.2;1;0.2" dur="2.4s" repeatCount="indefinite"/></text>
+    <text x="740" y="95" font-size="14" fill="#58a6ff">+ <animate attribute-name="opacity" values="1;0.2;1" dur="3s" repeatCount="indefinite"/></text>
+    <text x="120" y="430" font-size="14" fill="#58a6ff">. <animate attribute-name="opacity" values="0.3;1;0.3" dur="2s" repeatCount="indefinite"/></text>
+    <text x="760" y="420" font-size="16" fill="#39d353">* <animate attribute-name="opacity" values="0.8;0.2;0.8" dur="2.8s" repeatCount="indefinite"/></text>
+    <text x="700" y="150" font-size="12" fill="#d4a72c">. <animate attribute-name="opacity" values="0.2;0.9;0.2" dur="1.8s" repeatCount="indefinite"/></text>
+    <text x="95" y="150" font-size="12" fill="#d4a72c">+ <animate attribute-name="opacity" values="0.9;0.2;0.9" dur="2.2s" repeatCount="indefinite"/></text>
+  </g>
+
+  <!-- ASCII portrait (colored by spans) -->
+  <g class="ascii" transform="translate(210,85)">
+    <!-- hat -->
+    <text x="0" y="0" class="hat">              .-=========-.</text>
+    <text x="0" y="18" class="hat">            .-'  <tspan class="gold">*  .  *</tspan>   '-.</text>
+    <text x="0" y="36" class="hat">          .'   <tspan class="gold">.</tspan>    <tspan class="hat2">/|\</tspan>    <tspan class="gold">.</tspan>   '.</text>
+    <text x="0" y="54" class="hat">         /   <tspan class="gold">*</tspan>    <tspan class="hat2">/  |  \</tspan>    <tspan class="gold">*</tspan>   \</text>
+    <text x="0" y="72" class="hat">        /__________/___\__________\</text>
+    <text x="0" y="90" class="hat2">        \=========<tspan class="gold">|</tspan>=====<tspan class="gold">|</tspan>=========/</text>
+
+    <!-- face/hair -->
+    <text x="0" y="112" class="hair">          '.  <tspan class="hair">////</tspan><tspan class="skin">|</tspan><tspan class="hair">\\\\</tspan>  .'</text>
+    <text x="0" y="130" class="hair">            '.<tspan class="hair">|||</tspan><tspan class="skin">|</tspan><tspan class="hair">|||</tspan>.'</text>
+    <text x="0" y="148" class="skin">             (  <tspan class="eye">o</tspan>   <tspan class="eye">o</tspan>  )</text>
+    <text x="0" y="166" class="gold">            ==\   <tspan class="skin">|</tspan>   /==</text>
+    <text x="0" y="184" class="skin">              |  <tspan class="skin">. .</tspan>  |</text>
+    <text x="0" y="202" class="skin">              |   <tspan class="hair">~</tspan>   |</text>
+
+    <!-- beard -->
+    <text x="0" y="220" class="beard">            .-'"""""""'-.</text>
+    <text x="0" y="238" class="beard">          .'  \       /  '.</text>
+    <text x="0" y="256" class="beard">         /     \     /     \</text>
+    <text x="0" y="274" class="beard">        /       \   /       \</text>
+    <text x="0" y="292" class="beard">       |         \ /         |</text>
+    <text x="0" y="310" class="beard">       |          V          |</text>
+    <text x="0" y="328" class="beard">        \        / \        /</text>
+    <text x="0" y="346" class="beard">         \      /   \      /</text>
+    <text x="0" y="364" class="beard">          '.__/       \__.'</text>
+    <text x="0" y="382" class="beard">              \       /</text>
+    <text x="0" y="400" class="beard">               \     /</text>
+    <text x="0" y="418" class="beard">                \   /</text>
+    <text x="0" y="436" class="beard">                 \_/</text>
+
+    <!-- robes hint -->
+    <text x="0" y="454" class="robe">          .-----<tspan class="robe2">/|\</tspan>-----.</text>
+  </g>
+
+  <!-- quote and labels -->
+  <text class="quote" x="430" y="468" text-anchor="middle">
+    <tspan x="430" dy="0">"It does not do to dwell on dreams and forget to live."</tspan>
+  </text>
+  <text class="sig" x="430" y="492" text-anchor="middle">-- Albus Dumbledore (ASCII portrait)</text>
+
+  <!-- scanline animation -->
+  <rect x="20" y="60" width="820" height="90" fill="url(#scan)" opacity="0.7">
+    <animate attribute-name="y" values="60;420;60" dur="6s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- blinking cursor -->
+  <text x="360" y="36" class="title"> <tspan opacity="1">█<animate attribute-name="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/></tspan></text>
+</svg>
