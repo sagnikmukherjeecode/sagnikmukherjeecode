@@ -18,12 +18,24 @@
 ```
 
 <div align="center">
-  <img src="./assets/donut.svg" width="720" alt="Animated ASCII spinning donut (donut.c style)" />
+  <img src="./assets/donut.svg" width="700" alt="Animated ASCII spinning donut (donut.c style, slow rotation)" />
 </div>
 
-<div align="center">
-  <img src="./assets/oldman_ascii.svg" width="260" alt="Animated high-definition ASCII portrait of an elderly man (Albert Einstein, 1947, public domain)" />
-</div>
+<table><tr><td align="center" valign="top" width="270"><img src="./assets/wizard_ascii.svg" width="255" alt="Animated high-definition colored ASCII art of a cartoon mystic wizard" /></td><td align="left" valign="top">```console
+┌──────────────────────────────────────────────────────────────────────────────┐
+│ sagnik@linux:~$ cat manifesto.txt                                            │
+├──────────────────────────────────────────────────────────────────────────────┤
+│                                                                              │
+│   [01] correctness > cleverness                                              │
+│   [02] understand the why, not just the how                                  │
+│   [03] measure complexity, then optimize                                     │
+│   [04] fundamentals compound over time                                       │
+│                                                                              │
+│   alias  : Dumbledore (in debug logs)                                        │
+│   motto  : "Entropy always increases."                                       │
+│                                                                              │
+└──────────────────────────────────────────────────────────────────────────────┘
+```</td></tr></table>
 
 ```console
 ┌──────────────────────────────────────────────────────────────────────────────┐
@@ -58,41 +70,39 @@
 
 ```console
 ┌──────────────────────────────────────────────────────────────────────────────┐
-│ sagnik@linux:~$ tree fundamentals/                                           │
+│ sagnik@linux:~$ cat fundamentals/dsa.log                                     │
 ├──────────────────────────────────────────────────────────────────────────────┤
-│ fundamentals/                                                                │
-│ ├── dsa/                                                                     │
-│ │   ├── structures   arrays, strings, linked lists, stacks, queues,          │
-│ │   │                trees, graphs, hash maps                                │
-│ │   ├── algorithms   sorting, searching, recursion, greedy, BFS/DFS          │
-│ │   ├── techniques   two pointers, sliding window, hashing,                  │
-│ │   │                bit manipulation (basics)                               │
-│ │   └── complexity   Big-O time/space, trade-offs, edge cases                │
-│ ├── programming/                                                             │
-│ │   ├── oop          classes, abstraction, encapsulation,                    │
-│ │   │                inheritance, polymorphism                               │
-│ │   ├── practice     readable naming, modular code, small changes            │
-│ │   └── debugging    reproduce -> isolate -> trace -> fix -> verify          │
-│ ├── systems/                                                                 │
-│ │   ├── memory       pointers & references, stack vs heap,                   │
-│ │   │                data layout, basic memory management                    │
-│ │   ├── low_level    bits/bytes, compilation flow, execution model           │
-│ │   └── workflow     Linux/CLI, Git/GitHub, clean commit history             │
-│ └── math/                                                                    │
-│     ├── discrete     logic, sets, combinatorics intuition                    │
-│     └── quantum      qubits, superposition, measurement, gates,              │
-│                      linear-algebra intuition (basics)                       │
+│   structures    arrays · strings · linked lists · stacks · queues            │
+│                 trees · graphs · hash maps                                   │
+│   algorithms    sorting · searching · recursion · greedy · BFS / DFS         │
+│   techniques    two pointers · sliding window · hashing · bit basics         │
+│   complexity    Big-O time & space · trade-offs · edge cases                 │
+│   practice      clear invariants · test small cases · verify bounds          │
 └──────────────────────────────────────────────────────────────────────────────┘
 ```
 
 ```console
 ┌──────────────────────────────────────────────────────────────────────────────┐
-│ sagnik@linux:~$ printf '%s\n' "$PRINCIPLES"                                  │
+│ sagnik@linux:~$ cat fundamentals/systems.log                                 │
 ├──────────────────────────────────────────────────────────────────────────────┤
-│ [01] correctness > cleverness                                                │
-│ [02] understand the "why", not just the "how"                                │
-│ [03] measure complexity, then optimize                                       │
-│ [04] fundamentals compound over time                                         │
+│   oop           classes · abstraction · encapsulation                        │
+│                 inheritance · polymorphism                                   │
+│   memory        pointers & references · stack vs heap · data layout          │
+│   low_level     bits & bytes · compilation flow · execution model            │
+│   debugging     reproduce · isolate · trace · fix · verify                   │
+│   workflow      Linux / CLI · Git & GitHub · clean commit history            │
+│   habits        readable naming · modular code · small focused changes       │
+└──────────────────────────────────────────────────────────────────────────────┘
+```
+
+```console
+┌──────────────────────────────────────────────────────────────────────────────┐
+│ sagnik@linux:~$ cat fundamentals/math.log                                    │
+├──────────────────────────────────────────────────────────────────────────────┤
+│   discrete      logic · sets · combinatorics intuition                       │
+│   quantum       qubits · superposition · measurement · basic gates           │
+│                 linear-algebra intuition (basics / self-study)               │
+│   note          fundamentals first, Depth over buzzwords                     │
 └──────────────────────────────────────────────────────────────────────────────┘
 ```
 
@@ -100,14 +110,24 @@
 <tr><td><code>┌──────────────────────────────────────────────────────────────────────────────┐</code></td></tr>
 <tr><td><code>│ sagnik@linux:~$ ls ./stack --color=always                                    │</code></td></tr>
 <tr><td><code>├──────────────────────────────────────────────────────────────────────────────┤</code></td></tr>
-<tr><td align="center">![Java](https://img.shields.io/badge/Java-161b22?style=for-the-badge&logo=openjdk&logoColor=39d353)
-![Python](https://img.shields.io/badge/Python-161b22?style=for-the-badge&logo=python&logoColor=39d353)
-![C++](https://img.shields.io/badge/C%2B%2B-161b22?style=for-the-badge&logo=cplusplus&logoColor=58a6ff)
-![C](https://img.shields.io/badge/C-161b22?style=for-the-badge&logo=c&logoColor=58a6ff)
-![Git](https://img.shields.io/badge/Git-161b22?style=for-the-badge&logo=git&logoColor=f0883e)
-![GitHub](https://img.shields.io/badge/GitHub-161b22?style=for-the-badge&logo=github&logoColor=e6edf3)
-![Linux](https://img.shields.io/badge/Linux-161b22?style=for-the-badge&logo=linux&logoColor=39d353)
-![VS Code](https://img.shields.io/badge/VS%20Code-161b22?style=for-the-badge&logo=visualstudiocode&logoColor=58a6ff)</td></tr>
+<tr><td align="center">![Java](https://img.shields.io/badge/Java-161b22?style=flat-square&labelColor=0d1117&color=39d353)
+![Python](https://img.shields.io/badge/Python-161b22?style=flat-square&labelColor=0d1117&color=39d353)
+![C++](https://img.shields.io/badge/C%2B%2B-161b22?style=flat-square&labelColor=0d1117&color=58a6ff)
+![C](https://img.shields.io/badge/C-161b22?style=flat-square&labelColor=0d1117&color=58a6ff)
+![Data Structures](https://img.shields.io/badge/Data+Structures-161b22?style=flat-square&labelColor=0d1117&color=2ea043)
+![Algorithms](https://img.shields.io/badge/Algorithms-161b22?style=flat-square&labelColor=0d1117&color=2ea043)
+![OOP](https://img.shields.io/badge/OOP-161b22?style=flat-square&labelColor=0d1117&color=388bfd)
+![Problem Solving](https://img.shields.io/badge/Problem+Solving-161b22?style=flat-square&labelColor=0d1117&color=d29922)
+![Complexity](https://img.shields.io/badge/Complexity-161b22?style=flat-square&labelColor=0d1117&color=d29922)
+![Bit Basics](https://img.shields.io/badge/Bit+Basics-161b22?style=flat-square&labelColor=0d1117&color=8b949e)
+![Linux](https://img.shields.io/badge/Linux-161b22?style=flat-square&labelColor=0d1117&color=39d353)
+![Bash](https://img.shields.io/badge/Bash-161b22?style=flat-square&labelColor=0d1117&color=39d353)
+![Git](https://img.shields.io/badge/Git-161b22?style=flat-square&labelColor=0d1117&color=f0883e)
+![GitHub](https://img.shields.io/badge/GitHub-161b22?style=flat-square&labelColor=0d1117&color=e6edf3)
+![VS Code](https://img.shields.io/badge/VS+Code-161b22?style=flat-square&labelColor=0d1117&color=58a6ff)
+![Discrete Math](https://img.shields.io/badge/Discrete+Math-161b22?style=flat-square&labelColor=0d1117&color=a371f7)
+![Quantum Basics](https://img.shields.io/badge/Quantum+Basics-161b22?style=flat-square&labelColor=0d1117&color=a371f7)
+![Codeforces](https://img.shields.io/badge/Codeforces-161b22?style=flat-square&labelColor=0d1117&color=e3b341)</td></tr>
 <tr><td><code>└──────────────────────────────────────────────────────────────────────────────┘</code></td></tr>
 </table>
 
@@ -115,9 +135,9 @@
 <tr><td><code>┌──────────────────────────────────────────────────────────────────────────────┐</code></td></tr>
 <tr><td><code>│ sagnik@linux:~$ codeforces --handle dumbledore7007 --live                    │</code></td></tr>
 <tr><td><code>├──────────────────────────────────────────────────────────────────────────────┤</code></td></tr>
-<tr><td align="center"><a href="https://codeforces.com/profile/dumbledore7007"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fcodeforces.com%2Fapi%2Fuser.info%3Fhandles%3Ddumbledore7007&query=%24.result%5B0%5D.rating&label=rating&suffix=%20(newbie)&style=for-the-badge&logo=codeforces&logoColor=white&labelColor=161b22&color=238636&cacheSeconds=3600" alt="Codeforces rating (live)" /></a>
-<a href="https://codeforces.com/profile/dumbledore7007"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fcodeforces.com%2Fapi%2Fuser.info%3Fhandles%3Ddumbledore7007&query=%24.result%5B0%5D.maxRating&label=max%20rating&style=for-the-badge&logo=codeforces&logoColor=white&labelColor=161b22&color=238636&cacheSeconds=3600" alt="Codeforces max rating (live)" /></a>
-<a href="https://codeforces.com/profile/dumbledore7007"><img src="https://img.shields.io/badge/handle-dumbledore7007-161b22?style=for-the-badge&logo=codeforces&logoColor=39d353" alt="Codeforces profile" /></a>
+<tr><td align="center"><a href="https://codeforces.com/profile/dumbledore7007"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fcodeforces.com%2Fapi%2Fuser.info%3Fhandles%3Ddumbledore7007&query=%24.result%5B0%5D.rating&label=rating&suffix=%20(newbie)&style=flat-square&labelColor=0d1117&color=238636&cacheSeconds=3600" alt="Codeforces rating (live)" /></a>
+<a href="https://codeforces.com/profile/dumbledore7007"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fcodeforces.com%2Fapi%2Fuser.info%3Fhandles%3Ddumbledore7007&query=%24.result%5B0%5D.maxRating&label=max%20rating&style=flat-square&labelColor=0d1117&color=238636&cacheSeconds=3600" alt="Codeforces max rating (live)" /></a>
+<a href="https://codeforces.com/profile/dumbledore7007"><img src="https://img.shields.io/badge/handle-dumbledore7007-161b22?style=flat-square&labelColor=0d1117&color=39d353" alt="Codeforces profile" /></a>
 <br/><br/>
 <a href="https://codeforces.com/profile/dumbledore7007"><img src="https://codeforces-readme-stats.vercel.app/api/card?username=dumbledore7007&theme=github_dark&force_username=true&border_color=30363d&title_color=39d353&icon_color=58a6ff&bg_color=0d1117&font_family=Fira%20Code" alt="Codeforces stats card" /></a></td></tr>
 <tr><td><code>└──────────────────────────────────────────────────────────────────────────────┘</code></td></tr>
