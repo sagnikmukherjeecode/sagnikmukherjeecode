@@ -1,38 +1,34 @@
 # Setup — GitHub profile README (sagnikmukherjeecode)
 
-This folder is **separate** (no changes to BriefReady or anything else). It contains a dark, terminal-style GitHub profile README for `sagnikmukherjeecode`.
+Separate folder; no changes to BriefReady or anything else.
 
-## What's in here
-- `README.md` — the profile README (terminal aesthetic, animated typing + animated colored ASCII Dumbledore portrait, real fundamentals, live Codeforces stats)
-- `assets/dumbledore_ascii.svg` — animated colored ASCII portrait rendered from a real image
+## Files
+- `README.md` — terminal-outlined profile README
+- `assets/donut.svg` — animated ASCII spinning donut (donut.c-style 3D torus math, rendered frame-by-frame in SVG)
+- `assets/oldman_ascii.svg` — small, high-definition animated ASCII portrait of an elderly man rendered from a real photograph
 - `SETUP.md` / `seup.md` — this file
 
-## Design choices (learned from top GitHub profiles)
-- **Clarity over clutter:** strong profiles (e.g. DenverCoder1, anuraghazra, abhisheknaiidu-style profiles) keep a clear hierarchy: who you are → what you do → proof/links.
-- **Real signal:** real stack, real projects, real stats/handles > decorative fake badges or fake certifications.
-- **Consistent theme:** one visual language (terminal/matrix dark theme, green/blue accents) instead of mixed styles.
-- **Purposeful animation:** a little motion (typing SVG, subtle scanline in the ASCII portrait) adds personality without hurting readability.
-- **Recruiter-friendly:** name, role, contact, fundamentals, and links are easy to scan.
+## Design (what I learned from top GitHub profiles)
+- **Terminal outline everywhere:** every section is wrapped in a terminal window frame (title bar, box borders, prompt), so the profile reads like one cohesive terminal session.
+- **Hierarchy for recruiters:** who you are → what you know → real proof (Codeforces/GitHub live stats) → contact.
+- **Signal over decoration:** real fundamentals/languages/handles; no fake certificates or claims.
+- **Purposeful animation:** spinning ASCII donut, HD ASCII portrait shimmer/scanline, typing prompt/quote — animated ASCII, readable and professional.
 
-## Authenticity notes
-- GitHub: `sagnikmukherjeecode` (Sagnik Mukherjee, sagniksomu2004@gmail.com)
-- Real repos: `JAVA_LAB_24155346`, `Learning_Code`
-- Languages: Java, Python, C++, C
-- Codeforces: `dumbledore7007` (live rating/max badges + stats card from the official Codeforces API)
-- Fundamentals listed are genuine CS basics/interests only (no fake certifications, no fake degree/job claims)
+## Image / code attribution
+- `oldman_ascii.svg`: derived from **"Albert Einstein" (1947)** by **Orren Jack Turner**, Library of Congress, Wikimedia Commons — **Public domain** (https://commons.wikimedia.org/wiki/File:Albert_Einstein_Head.jpg). Converted to high-resolution ASCII (84x96 characters) and animated in SVG.
+- `donut.svg`: inspired by the classic C `donut.c` ASCII torus animation (public-domain concept; frames generated directly from the standard torus projection formula).
 
-## Image attribution (Dumbledore ASCII portrait)
-- Source image: "Wax figure of Albus Dumbledore" (Madame Tussauds London), by **HumMelissa_Glee** (Wikimedia Commons)
-- File: https://commons.wikimedia.org/wiki/File:Albus-DII_1.1.jpg
-- License: **CC BY 2.0** (https://creativecommons.org/licenses/by/2.0/)
-- The README uses a derived ASCII/SVG render for profile decoration, with attribution.
+## Authenticity
+- Sagnik Mukherjee / `@sagnikmukherjeecode` / sagniksomu2004@gmail.com
+- Languages: Java, Python, C++, C; tools: Linux, Git, GitHub, VS Code
+- Fundamentals: DSA, OOP, complexity, memory/low-level, debugging, discrete math, quantum computing basics (interest/basics)
+- Codeforces: `dumbledore7007` (rating/max shown live from official Codeforces API)
 
 ## Publish
-1. Create a **public** repo named exactly `sagnikmukherjeecode`.
-2. Copy `README.md` and the `assets/` folder into that repo.
-3. Commit and push to `main`.
+Repo: https://github.com/sagnikmukherjeecode/sagnikmukherjeecode (public, default branch `main`).
+Push updates with:
 
 ```bash
 cd ~/Projects/github-profile-sagnikmukherjeecode
-git push -u origin main
+git push origin main
 ```
