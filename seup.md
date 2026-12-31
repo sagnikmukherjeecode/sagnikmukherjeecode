@@ -2,34 +2,27 @@
 
 Separate folder; no changes to BriefReady or anything else.
 
-## What this is
-A modern, clean GitHub profile README modeled on the best high-star profile READMEs:
-gradient waving header banner, animated typing intro, crisp badge strip, scannable sections, real live stats, and easy contact links. No terminal walls, ASCII art, or decorative gimmicks.
+## Layout
+- **`assets/name_banner.svg`** — custom name banner: dark emerald gradient glow, large "SAGNIK MUKHERJEE" lettering, `@sagnikmukherjeecode`, animated accent line and `SM` monogram seal.
+- **Typing intro** — animated green typing line (DenverCoder1 typing SVG).
+- **Terminal grid** — four terminal windows in one two-column table (two windows per row): `neofetch`, `about.txt`, `now.log`, `contact.txt`.
+- **Badge columns** — two stacked columns of `for-the-badge` shields.io badges: Languages & Tools (brand colors + logos) on the left, Focus & live Codeforces Rank/Rating/Max Rating on the right.
+- **Stats** — Codeforces card, contribution streak, GitHub profile summary card.
+- No long fundamentals section, no blue gradient capsules, no ASCII art.
 
-## Sections
-- **Header + typing intro** — capsule-render gradient banner + DenverCoder1 typing SVG
-- **About Me** — concise, recruiter-friendly introduction
-- **Currently** — what I'm learning, building, and practicing
-- **Tech Stack** — `skillicons.dev` icon row + brand-colored `img.shields.io` badges with logos
-- **Fundamentals** — clean topic table + flat-square topic badges
-- **Codeforces** — live rating, max rating and rank badges from the official Codeforces API + stats card
-- **GitHub Stats** — profile summary card, contribution streak, activity graph
-- **Contact** — email, GitHub, Codeforces links
-- **Footer** — animated quote + waving gradient footer
-
-## Why the badges work now
-- Brand hex is the badge **message** (`/badge/Python-3776AB?...&logo=python`), which shields.io uses as the background color and hides the hex text — giving a clean label + logo.
-- All `&` in HTML `src` attributes are escaped as `&amp;` so `&section` / `&center` are never parsed as legacy HTML entities.
-- External stat providers used are all live and verified: `capsule-render.vercel.app`, `readme-typing-svg.demolab.com`, `skillicons.dev`, `img.shields.io`, `codeforces-readme-stats.vercel.app`, `github-profile-summary-cards.vercel.app`, `streak-stats.demolab.com`, `github-readme-activity-graph.vercel.app`.
+## Badge reliability
+- Brand hex is the shields.io message (`/badge/Python-3776AB?...&logo=python`), so the hex is used as the background color and hidden — clean label + logo only.
+- All `&` in HTML `src` attributes are escaped as `&amp;` so `&section` / `&center` are not parsed as legacy HTML entities.
+- All external URLs verified returning HTTP 200 SVG.
 
 ## Authenticity
 - Sagnik Mukherjee / `@sagnikmukherjeecode` / sagniksomu2004@gmail.com
-- Languages & tools: Java, Python, C++, C, Linux, Bash, Git, GitHub, VS Code
-- Fundamentals: DSA, algorithms, complexity, OOP, memory/low-level, debugging, discrete math, quantum computing basics (interest/basics)
-- Codeforces: `dumbledore7007` (live rating/max/rank via official API)
+- Java, Python, C++, C; Linux, Bash, Git, GitHub, VS Code
+- Codeforces `dumbledore7007` — rating/max/rank live from official API
+- Fundamentals listed are genuine basics/interests only
 
 ## Publish
-Repo: https://github.com/sagnikmukherjeecode/sagnikmukherjeecode (public, default branch `main`).
+Repo: https://github.com/sagnikmukherjeecode/sagnikmukherjeecode (public, `main`).
 Push updates with:
 
 ```bash
