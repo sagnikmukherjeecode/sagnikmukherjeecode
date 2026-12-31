@@ -1,36 +1,10 @@
 <div align="center">
 
-```text
-01010011 01000001 01000111 01001110 01001001 01001011
-sagnik@github:~$ ./init_profile.sh --theme=matrix
-[ OK ] identity      :: sagnikmukherjeecode (Sagnik Mukherjee)
-[ OK ] stack         :: Java · Python · C++ · C
-[ OK ] focus         :: fundamentals · problem solving · systems thinking
-[ OK ] motto         :: "Entropy always increases."
-[ OK ] status        :: building / learning / shipping
-```
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0d1117,50:0f2d1a,100:0d1117&height=190&text=Sagnik%20Mukherjee&fontSize=44&fontColor=39D353&stroke=238636&strokeWidth=1&desc=CS%20Student%20%7C%20Problem%20Solver%20%7C%20Builder&descAlignY=72&descSize=16&animation=fadeIn" width="100%" alt="header" />
 
-```text
-                                  .
-                                 /|\
-                                / | \        "It is our choices, Harry,
-                               /  |  \         that show what we truly are,
-                              /___|___\        far more than our abilities."
-                             |  _   _  |                       — Albus Dumbledore
-                             | |_| |_| |
-                             |    _    |
-                             |___|_|___|
-                                 /|\
-                                /_|_\
-```
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=2600&pause=1000&color=39D353&center=true&vCenter=true&width=860&lines=CS+student+building+strong+fundamentals.;Java+%7C+Python+%7C+C%2B%2B+%7C+C;Data+Structures+%7C+Algorithms+%7C+OOP+%7C+Memory;Learning+how+computers+really+work.;Clean+code.+Clear+thinking.+Consistent+growth." alt="Typing SVG" />
 
-# Sagnik Mukherjee
-
-**Computer Science Student** · **Problem Solver** · **Builder**
-
-`@sagnikmukherjeecode`&nbsp;&nbsp;·&nbsp;&nbsp;`aka "Dumbledore" in the debug logs`
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=2800&pause=1200&color=39D353&center=true&vCenter=true&width=860&lines=CS+student+building+strong+fundamentals.;Java+%7C+Python+%7C+C%2B%2B+%7C+C;Data+Structures+%7C+Algorithms+%7C+OOP+%7C+Memory;Learning+how+computers+really+work.)](https://git.io/typing-svg)
+<br/>
 
 <a href="https://github.com/sagnikmukherjeecode"><img src="https://komarev.com/ghpvc/?username=sagnikmukherjeecode&label=views&color=1f6f43&style=flat-square" alt="profile views" /></a>
 <a href="https://github.com/sagnikmukherjeecode?tab=followers"><img src="https://img.shields.io/github/followers/sagnikmukherjeecode?label=followers&style=flat-square&color=1f6f43&logo=github" alt="followers" /></a>
@@ -40,11 +14,43 @@ sagnik@github:~$ ./init_profile.sh --theme=matrix
 
 </div>
 
+```console
+sagnik@github:~$ ./init_profile.sh --theme=matrix
+[OK] identity      : sagnikmukherjeecode (Sagnik Mukherjee)
+[OK] stack         : Java / Python / C++ / C
+[OK] focus         : fundamentals / problem solving / systems thinking
+[OK] motto         : "Entropy always increases."
+[OK] status        : building / learning / shipping
+```
+
+<div align="center">
+
+```text
+                                     .
+                                    /|\
+                                   /*|*\
+                                  /  |  \
+                                 /   |   \
+                                /____|____\
+                               |  _     _  |
+                               | |_|   |_| |
+                               |     _     |
+                               |    |_|    |
+                               |___________|
+                                   |||
+                                  /|||\
+                                 /_|||_\
+```
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=400&size=14&duration=3200&pause=1400&color=8B949E&center=true&vCenter=true&width=920&lines=%22It+is+our+choices%2C+Harry%2C+that+show+what+we+truly+are%2C+far+more+than+our+abilities.%22;--+Albus+Dumbledore" alt="Dumbledore quote (animated)" />
+
+</div>
+
 ---
 
 ### `> whoami`
 
-I'm **Sagnik Mukherjee**, a Computer Science student who likes understanding systems from first principles — how data is represented, how algorithms scale, how memory behaves, and how clean logic becomes reliable software.
+I'm **Sagnik Mukherjee** (`@sagnikmukherjeecode`) — a Computer Science student who likes understanding systems from first principles: how data is represented, how algorithms scale, how memory behaves, and how clean logic becomes reliable software.
 
 This profile is my public workspace: learning in the open, building consistently, and getting sharper at the fundamentals that matter.
 
@@ -110,7 +116,7 @@ class Sagnik:
 **Math & Computing**
 - Discrete-math mindset: logic, sets, combinatorics intuition, decomposition
 - Quantum computing basics: qubits, superposition, measurement, gates, and the linear-algebra intuition behind them
-- Curious about the intersection of math, computation, and systems
+- Curious about where math, computation, and systems meet
 - Git/GitHub: version control, meaningful commits, branches, clean history
 
 </td>
@@ -202,9 +208,28 @@ featured-repos/
 
 ---
 
-<details>
-<summary><b><code>> run contrib-snake.svg</code></b> <sub>(optional · collapsed)</sub></summary>
-<br/>
+### `> ./matrix --rain`
+
+<div align="center">
+
+```text
+  .    *    .      *    .    *    .      *    .    *    .
+    .     .    *     .    .     .    *     .    .     .    *
+  *    .    .     .    *    .    .     .    *    .    .     .
+```
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=400&size=14&duration=1800&pause=700&color=238636&center=true&vCenter=true&multiline=true&repeat=true&width=820&height=100&lines=%24+while+(alive)+%7B+learn();+build();+improve();+%7D;%24+git+commit+-m+%22small+progress%2C+real+progress%22;%24+echo+%22Entropy+always+increases.%22;%24+%2F%2F+TODO%3A+be+1%25+better+than+yesterday" alt="animated terminal" />
+
+```text
+01001000 01000101 01001100 01001100 01001111 00100000 01010111 01001111 01010010 01001100 01000100
+```
+
+</div>
+
+---
+
+### `> run snake --contributions`
+
 <div align="center">
 
 <picture>
@@ -213,20 +238,24 @@ featured-repos/
   <img alt="github contribution snake animation" src="https://raw.githubusercontent.com/sagnikmukherjeecode/sagnikmukherjeecode/output/github-contribution-grid-snake-dark.svg" />
 </picture>
 
-<sub>Optional. Requires the snake workflow in the profile repo (see <code>SETUP.md</code>).</sub>
+<sub>Animated contribution snake — appears after the one-time GitHub Action setup below.</sub>
 
 </div>
-</details>
 
 ---
 
 <div align="center">
 
 ```text
-"Words are, in my not-so-humble opinion, our most inexhaustible source of magic."
-                                                                  — A. P. W. B. Dumbledore
++------------------------------------------------------------------+
+|  "Words are, in my not-so-humble opinion, our most               |
+|   inexhaustible source of magic."                                |
+|                                            — Albus Dumbledore    |
++------------------------------------------------------------------+
 ```
 
 <sub>Open to learning, building, and meaningful opportunities.</sub>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:0f2d1a,100:0d1117&height=3&section=footer" width="100%" alt="" />
 
 </div>
