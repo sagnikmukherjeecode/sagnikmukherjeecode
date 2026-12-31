@@ -1,56 +1,72 @@
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2200&pause=900&color=39D353&center=true&vCenter=true&width=720&height=45&lines=%24+whoami;sagnikmukherjeecode;Sagnik+Mukherjee+%E2%80%94+CS+Student+%2F+Builder" alt="whoami" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2200&pause=900&color=39D353&center=true&vCenter=true&width=780&height=45&lines=sagnik%40linux%3A~%24+whoami;Sagnik+Mukherjee+%7C+%40sagnikmukherjeecode;CS+Student+%2F+Builder+%2F+Problem+Solver" alt="terminal typing intro" />
 </div>
 
+```console
+sagnik@linux:~$ neofetch --profile sagnikmukherjeecode
+┌──────────────────────────────────────────────────────────────────────────────┐
+│  user        Sagnik Mukherjee  (@sagnikmukherjeecode)                       │
+│  role        CS Student / Aspiring Software Engineer                         │
+│  focus       data structures · algorithms · OOP · systems · problem solving  │
+│  languages   Java · Python · C++ · C                                         │
+│  tools       Linux · Git · GitHub · VS Code                                  │
+│  interests   math · low-level computing · quantum computing basics           │
+│  motto       "Entropy always increases."                                     │
+│  status      learning in public · open to opportunities                      │
+└──────────────────────────────────────────────────────────────────────────────┘
+```
+
 <div align="center">
-  <img src="./assets/dumbledore.svg" width="820" alt="Animated ASCII portrait of Albus Dumbledore" />
+  <img src="./assets/dumbledore_ascii.svg" width="760" alt="Animated colored ASCII portrait of Albus Dumbledore (source: Wikimedia Commons, CC BY 2.0)" />
+  <br/>
+  <sub><code>albus_dumbledore.jpg → ASCII render (animated) · source: Wikimedia Commons, CC BY 2.0 (HumMelissa_Glee)</code></sub>
 </div>
 
 <br/>
 
 ```console
-sagnik@linux:~$ neofetch --profile sagnikmukherjeecode
-┌──────────────────────────────────────────────────────────────────────────┐
-│  USER      Sagnik Mukherjee  (@sagnikmukherjeecode)                     │
-│  ROLE      CS Student / Aspiring Software Engineer                      │
-│  LOCATION  India                                                        │
-│  LANGUAGES Java · Python · C++ · C                                      │
-│  FOCUS     DSA · OOP · memory · systems · problem solving               │
-│  INTERESTS algorithms · math · quantum computing basics                 │
-│  OS/TOOLS  Linux · Git · GitHub · VS Code                               │
-│  MOTTO     "Entropy always increases."                                  │
-│  STATUS    learning in public / open to opportunities                   │
-└──────────────────────────────────────────────────────────────────────────┘
-```
-
-```console
 sagnik@linux:~$ cat about.txt
 ```
 
-> I'm a Computer Science student who likes understanding systems from first principles —  
-> how data is represented, how algorithms scale, how memory behaves, and how clean logic becomes reliable software.
+> I'm a Computer Science student who likes understanding systems from first principles — how data is represented, how algorithms scale, how memory behaves, and how clean logic becomes reliable software.
 >
-> I value clarity, correctness, and consistency. This GitHub is my public workspace:  
-> learning in the open, building steadily, and sharpening the fundamentals that matter.
+> I value clarity, correctness, and consistency. This GitHub is my public workspace: a place to learn in the open, build steadily, and sharpen the fundamentals that matter.
 
 ```console
-sagnik@linux:~$ cat fundamentals.md
+sagnik@linux:~$ cat profile.json
+{
+  "name": "Sagnik Mukherjee",
+  "alias": "Dumbledore (in debug logs)",
+  "email": "sagniksomu2004@gmail.com",
+  "languages": ["Java", "Python", "C++", "C"],
+  "interests": ["algorithms", "systems", "math", "quantum computing basics"],
+  "values": ["clarity", "correctness", "consistency"]
+}
 ```
 
-| `core/` | `details` |
-|---|---|
-| **Data Structures** | arrays, strings, linked lists, stacks, queues, trees, graphs, hash maps |
-| **Algorithms** | sorting, searching, recursion, greedy, BFS/DFS basics |
-| **Techniques** | two pointers, sliding window, hashing, bit manipulation (basics) |
-| **Complexity** | Big-O time/space analysis, trade-offs, edge cases |
-| **OOP** | classes, objects, abstraction, encapsulation, inheritance, polymorphism |
-| **Systems / Low-Level** | pointers & references, stack vs heap, data layout, memory basics, bits/bytes |
-| **C/C++ Perspective** | closer-to-machine thinking, compilation flow, execution mental model |
-| **Math & Computing** | discrete-math mindset (logic/sets/combinatorics), quantum computing basics (qubits, superposition, measurement, gates, linear-algebra intuition) |
-| **Workflow** | Linux/CLI, Git/GitHub, clean commits, reproduce → isolate → fix → verify |
+```console
+sagnik@linux:~$ tree fundamentals/
+fundamentals/
+├── dsa/
+│   ├── structures   arrays, strings, linked lists, stacks, queues, trees, graphs, hash maps
+│   ├── algorithms   sorting, searching, recursion, greedy, BFS/DFS basics
+│   ├── techniques   two pointers, sliding window, hashing, bit manipulation (basics)
+│   └── complexity   Big-O time/space, trade-offs, edge cases
+├── programming/
+│   ├── oop          classes, objects, abstraction, encapsulation, inheritance, polymorphism
+│   ├── practice     readable naming, modular code, small focused changes
+│   └── debugging    reproduce -> isolate -> trace -> fix -> verify
+├── systems/
+│   ├── memory       pointers & references, stack vs heap, data layout
+│   ├── low_level    bits/bytes, compilation flow, execution mental model
+│   └── workflow     Linux/CLI, Git/GitHub, clean commit history
+└── math/
+    ├── discrete     logic, sets, combinatorics intuition
+    └── quantum      qubits, superposition, measurement, gates, linear-algebra intuition (basics)
+```
 
 ```console
-sagnik@linux:~$ echo $PRINCIPLES
+sagnik@linux:~$ printf "%s\n" "$PRINCIPLES"
 [01] correctness > cleverness
 [02] understand the "why", not just the "how"
 [03] measure complexity, then optimize
@@ -58,7 +74,7 @@ sagnik@linux:~$ echo $PRINCIPLES
 ```
 
 ```console
-sagnik@linux:~$ ls ./stack
+sagnik@linux:~$ ls ./stack --color=always
 ```
 
 <div align="center">
@@ -76,6 +92,7 @@ sagnik@linux:~$ ls ./stack
 
 ```console
 sagnik@linux:~$ codeforces --handle dumbledore7007 --live
+fetching https://codeforces.com/api/user.info?handles=dumbledore7007 ... ok
 ```
 
 <div align="center">
@@ -111,14 +128,13 @@ sagnik@linux:~$ git stats --user sagnikmukherjeecode
 
 ```console
 sagnik@linux:~$ cat contact.txt
-email     : sagniksomu2004@gmail.com
-github    : https://github.com/sagnikmukherjeecode
-codeforces: https://codeforces.com/profile/dumbledore7007
+email      : sagniksomu2004@gmail.com
+github     : https://github.com/sagnikmukherjeecode
+codeforces : https://codeforces.com/profile/dumbledore7007
 ```
 
 <div align="center">
-  <br/>
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=400&size=13&duration=3000&pause=1200&color=8B949E&center=true&vCenter=true&width=900&height=30&lines=%22It+is+our+choices%2C+Harry%2C+that+show+what+we+truly+are%2C+far+more+than+our+abilities.%22+%E2%80%94+Albus+Dumbledore" alt="quote" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=400&size=13&duration=3200&pause=1400&color=8B949E&center=true&vCenter=true&width=920&height=30&lines=%22It+is+our+choices%2C+Harry%2C+that+show+what+we+truly+are%2C+far+more+than+our+abilities.%22+%E2%80%94+Albus+Dumbledore" alt="Dumbledore quote (animated)" />
   <br/>
   <sub><code>open to learning, building, and meaningful opportunities.</code></sub>
 </div>

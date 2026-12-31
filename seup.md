@@ -1,72 +1,38 @@
 # Setup — GitHub profile README (sagnikmukherjeecode)
 
-This folder is **separate** (no changes to BriefReady or anything else). It contains a dark, matrix-inspired, professional GitHub profile README for `sagnikmukherjeecode`.
+This folder is **separate** (no changes to BriefReady or anything else). It contains a dark, terminal-style GitHub profile README for `sagnikmukherjeecode`.
 
-## Design intent
+## What's in here
+- `README.md` — the profile README (terminal aesthetic, animated typing + animated colored ASCII Dumbledore portrait, real fundamentals, live Codeforces stats)
+- `assets/dumbledore_ascii.svg` — animated colored ASCII portrait rendered from a real image
+- `SETUP.md` / `seup.md` — this file
 
-- **Professional + readable first** (easy for employers to scan)
-- **Cool/futuristic matrix vibe** (green-on-dark, terminal-style headings)
-- **Subtle motion only** (one typing SVG; optional snake is collapsed)
-- **ASCII/quirky dev touches** (boot block, small Dumbledore ASCII, code blocks)
+## Design choices (learned from top GitHub profiles)
+- **Clarity over clutter:** strong profiles (e.g. DenverCoder1, anuraghazra, abhisheknaiidu-style profiles) keep a clear hierarchy: who you are → what you do → proof/links.
+- **Real signal:** real stack, real projects, real stats/handles > decorative fake badges or fake certifications.
+- **Consistent theme:** one visual language (terminal/matrix dark theme, green/blue accents) instead of mixed styles.
+- **Purposeful animation:** a little motion (typing SVG, subtle scanline in the ASCII portrait) adds personality without hurting readability.
+- **Recruiter-friendly:** name, role, contact, fundamentals, and links are easy to scan.
 
-## 10 real profile/repos used as design references (patterns only)
-
-No content was copied — only layout/formatting ideas.
-
-1. https://github.com/abhisheknaiidu/awesome-github-profile-readme
-2. https://github.com/DenverCoder1/DenverCoder1
-3. https://github.com/Anmol-Baranwal/Anmol-Baranwal
-4. https://github.com/rishavanand/github-profilinator
-5. https://github.com/anuraghazra/anuraghazra
-6. https://github.com/martonlederer/martonlederer
-7. https://github.com/gautamkrishnar/gautamkrishnar
-8. https://github.com/Platane/snk
-9. https://github.com/abhisheknaiidu/abhisheknaiidu
-10. https://github.com/CodeWhiteWeb/CodeWhiteWeb
-
-## Authenticity / safety
-
-Everything in the README is based on real info you gave or real public data:
+## Authenticity notes
 - GitHub: `sagnikmukherjeecode` (Sagnik Mukherjee, sagniksomu2004@gmail.com)
 - Real repos: `JAVA_LAB_24155346`, `Learning_Code`
-- Languages you named: Java, Python, C++, C
-- Codeforces handle (real): `dumbledore7007` (rating/max shown via **live official Codeforces API** badges/card)
-- Fundamentals listed are general CS fundamentals (no fake certifications, no fake job/degree claims)
+- Languages: Java, Python, C++, C
+- Codeforces: `dumbledore7007` (live rating/max badges + stats card from the official Codeforces API)
+- Fundamentals listed are genuine CS basics/interests only (no fake certifications, no fake degree/job claims)
+
+## Image attribution (Dumbledore ASCII portrait)
+- Source image: "Wax figure of Albus Dumbledore" (Madame Tussauds London), by **HumMelissa_Glee** (Wikimedia Commons)
+- File: https://commons.wikimedia.org/wiki/File:Albus-DII_1.1.jpg
+- License: **CC BY 2.0** (https://creativecommons.org/licenses/by/2.0/)
+- The README uses a derived ASCII/SVG render for profile decoration, with attribution.
 
 ## Publish
+1. Create a **public** repo named exactly `sagnikmukherjeecode`.
+2. Copy `README.md` and the `assets/` folder into that repo.
+3. Commit and push to `main`.
 
-1. Create a **public** repo named exactly `sagnikmukherjeecode` (same as your username).
-2. Copy `README.md` from this folder into that repo's root `README.md`.
-3. Push to `main`.
-
-## Optional: enable the contribution snake
-
-Create `.github/workflows/snake.yml` in the profile repo:
-
-```yaml
-name: Generate snake
-on:
-  schedule:
-    - cron: "0 0 * * *"
-  workflow_dispatch:
-jobs:
-  build:
-    runs-on: ubuntu-latest
-    permissions:
-      contents: write
-    steps:
-      - uses: Platane/snk/svg-only@v3
-        with:
-          github_user_name: sagnikmukherjeecode
-          outputs: |
-            dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
-      - uses: crazy-max/ghaction-github-pages@v4
-        with:
-          target_branch: output
-          build_dir: dist
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+```bash
+cd ~/Projects/github-profile-sagnikmukherjeecode
+git push -u origin main
 ```
-
-Then run the workflow once from the Actions tab.
